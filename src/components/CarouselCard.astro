@@ -1,0 +1,45 @@
+---
+import { Image } from 'astro:assets';
+interface Props {
+  setTitle: string;
+  setDescription: string;
+  setPatreon?: string;
+  setShop?: string;
+  setGumroad?: string;
+  img: string;
+  captionTitle: string;
+  captionDesc: string;
+}
+
+const {
+  setTitle,
+  setDescription,
+  setPatreon = '',
+  setShop = '',
+  setGumroad = '',
+  img,
+  captionTitle,
+  captionDesc,
+} = Astro.props;
+---
+
+<figure
+  class="carousel__slide"
+  data-title={setTitle}
+  data-desc={setDescription}
+  data-patreon={setPatreon}
+  data-shop={setShop}
+  data-gumroad={setGumroad}
+>
+  <button
+    class="carousel__image-button"
+    type="button"
+    aria-label={`Abrir set ${setTitle}`}
+  >
+    <img src={img} alt={`Preview del set ${setTitle}`} loading="lazy" />
+  </button>
+  <figcaption>
+    <b>{captionTitle}</b>
+    <span>{captionDesc}</span>
+  </figcaption>
+</figure>

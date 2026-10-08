@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "month": "SEP",
+    "day": "01",
+    "eventName": "Expo Anime Monclova",
+    "city": "Monclova",
+    "cosplay": "Lili · Tekken 8",
+    "details": "Photocard booth + fotos + mini meet."
+  },
+  {
+    "id": "2",
+    "month": "OCT",
+    "day": "16",
+    "eventName": "Expo Anime Frontera",
+    "city": "Frontera",
+    "cosplay": "Noctis · Final Fantasy XV",
+    "details": "Sesión temática + prints exclusivos."
+  }
+]

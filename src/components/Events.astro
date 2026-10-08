@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import EventCard from './EventCard.astro';
+
+const events = await getCollection('events');
+---
+
+<section id="events" class="panel">
+  <h2>✦ NEXT EVENTS / 次のイベント ✦</h2>
+  <div class="event-list">
+    {events.map((event) => (
+      <EventCard
+        month={event.data.month}
+        day={event.data.day}
+        eventName={event.data.eventName}
+        city={event.data.city}
+        cosplay={event.data.cosplay}
+        details={event.data.details}
+      />
+    ))}
+  </div>
+</section>

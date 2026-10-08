@@ -1,0 +1,50 @@
+---
+import '@styles/global.css';
+import Navbar from '@components/Navbar.astro';
+import Footer from '@components/Footer.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = '★ BLUEBERRY ICECHERRY ★',
+  description = 'Blog Y2K de cosplay con vibra de web japonesa de los años 2000.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ff4db1" />
+    <meta name="color-scheme" content="light" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <div id="sparkle-layer" aria-hidden="true"></div>
+
+    <Navbar />
+
+    <main id="home" class="page-shell">
+      <slot />
+      <Footer />
+    </main>
+
+    <script>
+      import '../scripts/index.js';
+    </script>
+  </body>
+</html>

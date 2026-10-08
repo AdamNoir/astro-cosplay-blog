@@ -1,0 +1,117 @@
+---
+import { getCollection } from 'astro:content';
+import CarouselCard from './CarouselCard.astro';
+
+const sets = await getCollection('sets');
+---
+
+<section id="gallery" class="panel gallery-panel">
+  <h2>♡ PHOTO SET GALLERY / 写真 ♡</h2>
+  <p class="gallery-intro">
+    Desliza, usa las flechas o toca una miniatura. En celular funciona con swipe
+    ♡
+  </p>
+
+  <div
+    class="carousel"
+    id="setCarousel"
+    aria-label="Carrusel de sets de cosplay"
+  >
+    <button
+      class="carousel__arrow carousel__arrow--prev"
+      type="button"
+      aria-label="Set anterior">‹</button
+    >
+
+    <div class="carousel__viewport">
+      <div class="carousel__track">
+        {
+          sets.map((set) => (
+            <CarouselCard
+              setTitle={set.data.setTitle}
+              setDescription={set.data.setDescription}
+              setPatreon={set.data.setPatreon}
+              setShop={set.data.setShop}
+              setGumroad={set.data.setGumroad}
+              img={set.data.img}
+              captionTitle={set.data.captionTitle}
+              captionDesc={set.data.captionDesc}
+            />
+          ))
+        }
+      </div>
+    </div>
+
+    <button
+      class="carousel__arrow carousel__arrow--next"
+      type="button"
+      aria-label="Set siguiente">›</button
+    >
+  </div>
+
+  <div class="carousel__dots" aria-label="Elegir set"></div>
+  <div class="carousel__thumbs" aria-label="Miniaturas del carrusel"></div>
+</section>
+
+<dialog id="photoModal" class="lightbox" aria-labelledby="modalTitle">
+  <button
+    id="closeModal"
+    class="lightbox__close"
+    type="button"
+    aria-label="Cerrar">×</button
+  >
+
+  <button
+    id="modalPrev"
+    class="lightbox__arrow lightbox__arrow--prev"
+    type="button"
+    aria-label="Set anterior">‹</button
+  >
+
+  <div class="lightbox__content">
+    <div class="lightbox__media">
+      <img id="modalImage" alt="" />
+    </div>
+
+    <div class="lightbox__caption">
+      <h2 id="modalTitle">Photo set</h2>
+      <p id="modalDesc"></p>
+
+      <div class="set-buy-links" id="modalBuyLinks">
+        <a
+          id="modalPatreon"
+          class="set-buy-button set-buy-button--patreon"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden>♡ VER EN PATREON</a
+        >
+
+        <a
+          id="modalShop"
+          class="set-buy-button set-buy-button--shop"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden>★ COMPRAR SET</a
+        >
+
+        <a
+          id="modalGumroad"
+          class="set-buy-button set-buy-button--gumroad"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden>☆ GUMROAD</a
+        >
+      </div>
+    </div>
+  </div>
+
+  <button
+    id="modalNext"
+    class="lightbox__arrow lightbox__arrow--next"
+    type="button"
+    aria-label="Set siguiente">›</button
+  >
+</dialog>

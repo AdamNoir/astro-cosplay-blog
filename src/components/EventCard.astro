@@ -1,0 +1,25 @@
+---
+interface Props {
+  month: string;
+  day: string;
+  eventName: string;
+  city: string;
+  cosplay: string;
+  details: string;
+}
+
+const { month, day, eventName, city, cosplay, details } = Astro.props;
+---
+
+<article class="event-item">
+  <div class="event-date" aria-label={`${day} ${month}`}>
+    <b>{month}</b>
+    <span>{day}</span>
+  </div>
+
+  <div>
+    <h3>{eventName}</h3>
+    <p>📍 {city} · Cosplay: {cosplay}</p>
+    <small>{details}</small>
+  </div>
+</article>

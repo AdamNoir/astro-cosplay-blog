@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Hero from '@components/Hero.astro';
+import SidebarLeft from '@components/SidebarLeft.astro';
+import SidebarRight from '@components/SidebarRight.astro';
+import Home from '@components/Home.astro';
+---
+
+<BaseLayout>
+  <Hero />
+
+  <section class="three-col" aria-label="Contenido principal del sitio">
+    <SidebarLeft />
+    <Home />
+    <SidebarRight />
+  </section>
+</BaseLayout>

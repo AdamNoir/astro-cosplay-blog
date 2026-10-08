@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "setTitle": "Bocchi",
+    "setDescription": "Set casual inspirado en Bocchi the Rock!",
+    "setPatreon": "https://patreon.com/",
+    "setShop": "https://www.google.com/",
+    "setGumroad": "",
+    "img": "/images/sets/bochi.JPG",
+    "captionTitle": "Bocchi the Rock!",
+    "captionDesc": "Casual set"
+  },
+  {
+    "id": "2",
+    "setTitle": "White",
+    "setDescription": "Set de 12 fotos estilo casual.",
+    "setPatreon": "https://patreon.com/",
+    "setShop": "https://www.google.com/",
+    "setGumroad": "",
+    "img": "/images/sets/white.JPG",
+    "captionTitle": "White Set",
+    "captionDesc": "12 fotos"
+  },
+  {
+    "id": "3",
+    "setTitle": "Morrigan",
+    "setDescription": "Set de 12 fotos inspirado en Morrigan.",
+    "setPatreon": "https://patreon.com/",
+    "setShop": "https://www.google.com/",
+    "setGumroad": "https://www.google.com/",
+    "img": "/images/sets/morrigan.JPG",
+    "captionTitle": "Morrigan Set",
+    "captionDesc": "12 fotos"
+  },
+  {
+    "id": "4",
+    "setTitle": "Cammy",
+    "setDescription": "Set de 12 fotos inspirado en Cammy.",
+    "setPatreon": "https://patreon.com/",
+    "setShop": "https://www.google.com/",
+    "setGumroad": "",
+    "img": "/images/sets/cammy.JPG",
+    "captionTitle": "Cammy Set",
+    "captionDesc": "12 fotos"
+  }
+]
